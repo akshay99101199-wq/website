@@ -4,9 +4,27 @@
         align-items: center;
     }
 
-    .feature-sections{
-        background-image: url('../service.png');
-        background-size: contain;
+    .feature-sections {
+        overflow: hidden;
+        background:
+            radial-gradient(ellipse at 2% 48%, rgba(0, 153, 242, 0.2), transparent 34%),
+            radial-gradient(ellipse at 98% 20%, rgba(243, 108, 33, 0.12), transparent 27%),
+            linear-gradient(125deg, #eaf5ff 0%, #ffffff 48%, #edf7ff 100%);
+        color: var(--primary-dark);
+    }
+
+    .feature-sections .sub-heading {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: #0876c9;
+    }
+
+    .feature-sections .sub-heading::before {
+        width: 32px;
+        height: 3px;
+        background: var(--secondary-color);
+        content: "";
     }
 
     .about-flex>div {
