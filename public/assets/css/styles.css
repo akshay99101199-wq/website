@@ -1241,12 +1241,13 @@ body p {
 .ecosystem-flow-sources li {
     position: absolute;
     display: flex;
-    width: 27.4%;
-    height: 9.2%;
+    width: max-content;
+    max-width: 90%;
+    min-height: 9.2%;
     align-items: center;
     justify-content: center;
     gap: 8px;
-    padding: 0 7px;
+    padding: 10px 12px;
     border: 1px solid rgba(255, 255, 255, .22);
     border-radius: 7px;
     background: var(--primary-dark);
@@ -1295,8 +1296,6 @@ body p {
 
 .ecosystem-flow-sources li.ecosystem-flow-source-social {
     top: 87%;
-    width: 35%;
-    font-size: clamp(8px, .78vw, 10px);
 }
 
 .ecosystem-flow-note {
