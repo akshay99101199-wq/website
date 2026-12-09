@@ -1,5 +1,5 @@
 @extends('layouts.app')
-@section('title','Dhronix Bharat Technologies | IT Solutions')
+@section('title','Dhronix Bharat Technologies | Software & IT Solutions')
 @section('content')
 <section class="hero-section hero home-hero-carousel is-loading" id="home" style="background-image: url('assets/hero2.png');background-repeat: no-repeat;
        background-size:100% 90%;" data-hero-carousel aria-roledescription="carousel" aria-label="Dhronix software solutions">
