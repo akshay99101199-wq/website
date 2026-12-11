@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('title','Dhronix Bharat Technologies | Software & IT Solutions')
 @section('content')
-<section class="hero-section hero home-hero-carousel is-loading" id="home" style="background-image: url('assets/hero2.png');background-repeat: no-repeat;
+<section class="hero-section hero home-hero-carousel is-loading" id="home" style="background-image: url('public/assets/hero2.png');background-repeat: no-repeat;
        background-size:100% 90%;" data-hero-carousel aria-roledescription="carousel" aria-label="Dhronix software solutions">
     <div class="hero-carousel-viewport">
         <article class="hero-slide is-active" data-hero-slide role="group" aria-roledescription="slide" aria-label="1 of 3" aria-hidden="false" aria-labelledby="hero-slide-title-1">
@@ -78,7 +78,7 @@
                     <h1 class="hero-slide-title" id="hero-slide-title-3" aria-label="Make every interaction count">Make every<br>interaction <span class="highlight"><span class="typed-text typed-text--digital" data-typed-words="count.|stand out|grow with you" aria-hidden="true"></span></span><span class="hero-title-overlays" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></span></h1>
 
                     <p class="lead-text animate-fade-up delay-2">Launch polished eCommerce, cloud, and mobile experiences that are ready to grow with you.</p>
-                   
+
                     <div class="hero-input-group">
                         <div class="input-wrapper">
                             <img src="https://flagcdn.com/w20/in.png" alt="India" class="flag-icon">
@@ -353,7 +353,7 @@
                     aria-selected="true" aria-controls="why-service-panel" tabindex="0"
                     data-title="Nidhi Software"
                     data-description="Manage members, savings, deposits, and loan operations in one secure platform. Automated workflows and clear reports help your Nidhi company serve members efficiently."
-                    data-image="{{ asset('assets/service2.png') }}"
+                    data-image="{{ asset('public/assets/service2.png') }}"
                     data-image-alt="Nidhi, NBFC, ERP, and eCommerce software solutions">
                     <i class="fas fa-users" aria-hidden="true"></i><span>Nidhi Software</span>
                 </button>
@@ -361,7 +361,7 @@
                     aria-selected="false" aria-controls="why-service-panel" tabindex="-1"
                     data-title="NBFC Software"
                     data-description="Streamline loan origination, customer records, EMI schedules, collections, and operational reporting with software designed for lending teams."
-                    data-image="{{ asset('assets/service6.png') }}"
+                    data-image="{{ asset('public/assets/service6.png') }}"
                     data-image-alt="Business software dashboard and digital lending tools">
                     <i class="fas fa-landmark" aria-hidden="true"></i><span>NBFC Software</span>
                 </button>
@@ -369,7 +369,7 @@
                     aria-selected="false" aria-controls="why-service-panel" tabindex="-1"
                     data-title="ERP Accounting"
                     data-description="Connect accounting, billing, inventory, and day-to-day workflows in one system. Get a clearer view of business operations and make informed decisions."
-                    data-image="{{ asset('assets/service5.png') }}"
+                    data-image="{{ asset('public/assets/service5.png') }}"
                     data-image-alt="Business analytics dashboard for ERP and accounting">
                     <i class="fas fa-file-invoice-dollar" aria-hidden="true"></i><span>ERP Accounting</span>
                 </button>
@@ -377,7 +377,7 @@
                     aria-selected="false" aria-controls="why-service-panel" tabindex="-1"
                     data-title="eCommerce Platforms"
                     data-description="Launch responsive B2B or B2C shopping experiences with product catalogs, order management, and secure checkout integrations tailored to your business."
-                    data-image="{{ asset('assets/service4.png') }}"
+                    data-image="{{ asset('public/assets/service4.png') }}"
                     data-image-alt="eCommerce sales and analytics dashboard">
                     <i class="fas fa-cart-shopping" aria-hidden="true"></i><span>eCommerce</span>
                 </button>
@@ -385,7 +385,7 @@
                     aria-selected="false" aria-controls="why-service-panel" tabindex="-1"
                     data-title="Mobile Applications"
                     data-description="Give customers and teams a simple way to connect with your business through Android and iOS apps with thoughtful interfaces and secure integrations."
-                    data-image="{{ asset('assets/service3.png') }}"
+                    data-image="{{ asset('public/assets/service3.png') }}"
                     data-image-alt="Mobile and custom software development workspace">
                     <i class="fas fa-mobile-screen-button" aria-hidden="true"></i><span>Mobile Apps</span>
                 </button>
@@ -393,7 +393,7 @@
                     aria-selected="false" aria-controls="why-service-panel" tabindex="-1"
                     data-title="Custom Software"
                     data-description="Replace manual work with software built around your processes, requirements, and future plans—from focused tools to connected business platforms."
-                    data-image="{{ asset('assets/service1.png') }}"
+                    data-image="{{ asset('public/assets/service1.png') }}"
                     data-image-alt="Software team collaborating on custom business solutions">
                     <i class="fas fa-code" aria-hidden="true"></i><span>Custom Software</span>
                 </button>
@@ -411,7 +411,7 @@
                 </div>
 
                 <div class="features-image">
-                    <img src="{{ asset('assets/service2.png') }}"
+                    <img src="{{ asset('public/assets/service2.png') }}"
                         alt="Nidhi, NBFC, ERP, and eCommerce software solutions"
                         class="laptop-img" data-service-image>
                 </div>

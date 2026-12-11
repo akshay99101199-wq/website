@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('title','Contact Us')
 @section('content')
-<link rel="stylesheet" href="{{ asset('assets/css/contact.css') }}">
+<link rel="stylesheet" href="{{ asset('public/assets/css/contact.css') }}">
 
 <!-- ======================== PAGE HEADER ======================== -->
 
@@ -77,7 +77,7 @@
 
         <!-- Left: Image -->
         <div class="contact-form-img animate-on-scroll">
-            <img src="{{ asset('assets/contact.png') }}"
+            <img src="{{ asset('public/assets/contact.png') }}"
                 alt="Contact Dhronix Tech">
             <div class="contact-image-caption">
                 <span>YOUR NEXT STEP</span>
@@ -139,6 +139,6 @@
     </iframe>
 </div>
 
-<script src="{{ asset('assets/js/contact.js') }}"></script>
+<script src="{{ asset('public/assets/js/contact.js') }}"></script>
 
 @endsection

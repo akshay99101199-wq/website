@@ -7,7 +7,7 @@
 
             <!-- Company -->
                 <div class="footer-company animate-on-scroll"><a href="{{ route('home') }}" class="footer-brand">
-                    <img src="{{ asset('assets/logobgrem.png') }}"
+                    <img src="{{ asset('public/assets/logobgrem.png') }}"
                         alt="Dhronix Bharat Technologies">
                 </a>
                 <p class="footer-description">

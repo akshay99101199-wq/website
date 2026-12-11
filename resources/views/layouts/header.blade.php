@@ -2,7 +2,7 @@
   <header class="header">
       <div class="container">
           <nav class="navbar">
-              <a href="{{route('home')}}" class="brand"><img src="{{ asset('assets/logo.png') }}" alt="Dhronix Logo"
+              <a href="{{route('home')}}" class="brand"><img src="{{ asset('public/assets/logo.png') }}" alt="Dhronix Logo"
                       class="brand-logo"></a>
               <ul class="nav-links">
                   <li><a href="{{route('home')}}" class="active"><i class="fas fa-home"

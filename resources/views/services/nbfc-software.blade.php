@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('title', 'NBFC Software | Dhronix Bharat Technologies')
 @section('content')
-<link rel="stylesheet" href="{{ asset('assets/css/service-detail.css') }}">
+<link rel="stylesheet" href="{{ asset('public/assets/css/service-detail.css') }}">
 <main class="service-detail service-detail--nbfc-software">
     <section class="service-page-hero service-page-hero--nbfc-software">
         <div class="container">
@@ -13,7 +13,7 @@
                         <li><a href="{{ route('services') }}">Solutions</a></li>
                         <li>/</li>
                         <li>NBFC Software</li>
-                        
+
                     </ul>
                     <br/>
                     <!-- <div class="hero-icon-badge"><i class="fas fa-university"></i></div> -->

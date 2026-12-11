@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('title','Our Services')
 @section('content')
-<link rel="stylesheet" href="{{ asset('assets/css/service-page.css') }}">
+<link rel="stylesheet" href="{{ asset('public/assets/css/service-page.css') }}">
 
 <!-- Page Header -->
  <div class="page-header">
@@ -253,7 +253,7 @@
                 <div class="ecosystem-flow-network" aria-label="Dhronix Bharat Technologies brings software solutions together">
                     <div class="ecosystem-flow-orbit"></div>
                     <div class="ecosystem-flow-core">
-                        <img class="ecosystem-flow-core-logo" src="{{ asset('assets/favicon.png') }}"
+                        <img class="ecosystem-flow-core-logo" src="{{ asset('public/assets/favicon.png') }}"
                             alt="Dhronix Bharat Technologies logo">
                         <span>Dhronix Bharat<br>Technologies</span>
                     </div>

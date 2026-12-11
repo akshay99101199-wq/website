@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('title', 'Nidhi Software | Dhronix Bharat Technologies')
 @section('content')
-<link rel="stylesheet" href="{{ asset('assets/css/service-detail.css') }}">
+<link rel="stylesheet" href="{{ asset('public/assets/css/service-detail.css') }}">
 <main class="service-detail service-detail--nidhi-software">
 <section class="service-page-hero service-page-hero--nidhi-software">
     <div class="container">
@@ -194,9 +194,9 @@
             <h2>Benefits of Dhronix <span class="highlight">Nidhi Software</span></h2>
             <p>Trusted by 200+ Nidhi Companies across India, our platform is the most reliable choice for your business growth.</p>
         </div>
-        
+
         <img src="{{ asset('assets/service2.png') }}" alt="Nidhi Software Demo" width="600" height="400" style="display:block;max-width:100%;height:auto;margin:0 auto 24px;border-radius:8px;">
-         
+
         <div class="nidhi-benefit-cards">
             <article class="nidhi-benefit-card animate-on-scroll">
                 <span class="nidhi-benefit-icon"><i class="fas fa-globe"></i></span>
@@ -241,6 +241,6 @@
 </section>
 
 <!-- ======================== FOOTER ======================== -->
-    
+
 </main>
 @endsection

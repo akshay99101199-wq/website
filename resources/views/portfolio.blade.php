@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('title', 'Portfolio | Dhronix Bharat Technologies')
 @section('content')
-<link rel="stylesheet" href="{{ asset('assets/css/portfolio.css') }}">
+<link rel="stylesheet" href="{{ asset('public/assets/css/portfolio.css') }}">
 
 @php
     $projects = [
@@ -172,6 +172,6 @@
     </a>
 </dialog>
 
-<script src="{{ asset('assets/js/portfolio.js') }}"></script>
+<script src="{{ asset('public/assets/js/portfolio.js') }}"></script>
 
 @endsection

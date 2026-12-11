@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('title', 'eCommerce Solutions | Dhronix Bharat Technologies')
 @section('content')
-<link rel="stylesheet" href="{{ asset('assets/css/service-detail.css') }}">
+<link rel="stylesheet" href="{{ asset('public/assets/css/service-detail.css') }}">
 <main class="service-detail service-detail--ecommerce">
 <section class="service-page-hero service-page-hero--ecommerce">
         <div class="container">
@@ -188,6 +188,6 @@
     </section>
 
   <!-- ======================== FOOTER ======================== -->
-    
+
 </main>
 @endsection
